@@ -92,7 +92,7 @@ variable "domain_zone_id" {
 variable "lambda_runtime" {
   description = "Lambda function runtime"
   type        = string
-  default     = "python3.14"
+  default     = "python3.15"
 }
 
 variable "lambda_snap_start_enabled" {
